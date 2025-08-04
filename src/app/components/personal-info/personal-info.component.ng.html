@@ -1,0 +1,8 @@
+@if (personalInfo) {
+  <img [src]="'assets/images/' + personalInfo.imageUrl" alt="Photo" />
+  <h1>{{ personalInfo.name }}</h1>
+  <h2>{{ personalInfo.role }}</h2>
+  <p>{{ personalInfo.contact.email }}</p>
+  <p>{{ personalInfo.contact.phone }}</p>
+}
+

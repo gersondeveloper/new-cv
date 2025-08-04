@@ -1,0 +1,11 @@
+{
+  "imageUrl": "photo.jpg",
+  "name": "Gerson Cardoso Filho",
+  "role": "Full Stack Engineer",
+  "contact": {
+    "linkedinUrl": "https://linkedin.com/my-profile-url",
+    "email": "gersoncfilho@mac.com",
+    "phone": "+351 913 995 497",
+    "githubUrl": "https://github.com/gersondeveloper"
+  }
+}

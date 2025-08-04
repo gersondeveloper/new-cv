@@ -1,0 +1,12 @@
+<main>
+  <div class="grid grid-cols-[1fr_4fr] gap-4">
+    <div class="bg-amber-500">
+      @if (personalInfo) {
+        <app-personal-info [personalInfo]="personalInfo" />
+      }
+    </div>
+    <div class="bg-amber-700">
+      <app-main-layout />
+    </div>
+  </div>
+</main>
